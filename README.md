@@ -22,7 +22,7 @@ A deterministic, from-scratch implementation of a minimal regular expression eng
 
 ### Technical Stack
 
-- **Languages:** Python, C / C++ (embedded)
+- **Languages:** Python, Java, C / C++ (embedded)
 - **Embedded & IoT:** ESP32-S3, PlatformIO, Raspberry Pi (Embedded Linux, `systemd`), MQTT (Mosquitto), I²C sensors
 - **Machine Learning & Data:** `scikit-learn`, Keras, LiteRT / ONNX Runtime, NumPy, pandas
 - **Engineering & Verification:** `pytest`, Git, Linux CLI, InfluxDB, Grafana
@@ -33,7 +33,7 @@ A deterministic, from-scratch implementation of a minimal regular expression eng
 
 - **Domains:** Predictive maintenance, environmental monitoring, smart grids, and health/assistive technologies (civil applications).
 - **Next steps (2027):** Completing my B.Sc. in March 2027, starting an **M.Sc. in Computer Engineering (Machine Learning)**, and expanding my thesis platform with Docker, FastAPI, and **MCP (Model Context Protocol)** integrations.
-- **Background bonus:** Comfortable with EU R&I ecosystems (Horizon Europe, work packages, deliverables, technical documentation in English).
+- **Background bonus:** Previous Bachelor's degree in Political Science (European Studies, Roma Tre University), followed by two years in EU project design (Brussels and Leitat Technological Center) before enrolling in Computer Engineering. Comfortable with EU R&I ecosystems (Horizon Europe, work packages, deliverables, technical documentation in English).
 
 ---
 
